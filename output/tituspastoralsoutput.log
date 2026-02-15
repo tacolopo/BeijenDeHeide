@@ -1,0 +1,27 @@
+Pauline: ['Romans', '1 Corinthians', '2 Corinthians', 'Galatians', 'Philippians', '1 Thessalonians', 'Philemon']
+Training: 283 Pauline + 378 impostor = 661 chunks
+Run 1: Titus = 56.9% Pauline (4/7 chunks)
+Run 2: Titus = 33.1% Pauline (2/7 chunks)
+Run 3: Titus = 42.5% Pauline (3/7 chunks)
+Run 4: Titus = 13.8% Pauline (1/7 chunks)
+Run 5: Titus = 30.8% Pauline (2/7 chunks)
+Mean across 5 runs: 35.4% ± 14.2%
+Pauline: ['Romans', '1 Corinthians', '2 Corinthians', 'Galatians', 'Philippians', '1 Thessalonians', 'Philemon', '1 Timothy', '2 Timothy']
+Training: 318 Pauline + 378 impostor = 696 chunks
+Run 1: Titus = 83.8% Pauline (6/7 chunks)
+Run 2: Titus = 56.5% Pauline (4/7 chunks)
+Run 3: Titus = 53.4% Pauline (5/7 chunks)
+Run 4: Titus = 88.6% Pauline (7/7 chunks)
+Run 5: Titus = 85.7% Pauline (6/7 chunks)
+Mean across 5 runs: 73.6% ± 15.3%
+Pauline: ['Romans', '1 Corinthians', '2 Corinthians', 'Galatians', 'Philippians', '1 Thessalonians', 'Philemon', 'Ephesians', 'Colossians', '2 Thessalonians', '1 Timothy', '2 Timothy', 'Hebrews']
+Training: 431 Pauline + 378 impostor = 809 chunks
+Run 1: Titus = 69.8% Pauline (5/7 chunks)
+Run 2: Titus = 70.4% Pauline (5/7 chunks)
+Run 3: Titus = 31.5% Pauline (1/7 chunks)
+Run 4: Titus = 71.6% Pauline (5/7 chunks)
+Run 5: Titus = 71.3% Pauline (5/7 chunks)
+Mean across 5 runs: 62.9% ± 15.7%
+Baseline (7 undisputed): 35.4% ± 14.2%
+With Pastorals (+1Tim, +2Tim): 73.6% ± 15.3%
+All disputed as Pauline: 62.9% ± 15.7%

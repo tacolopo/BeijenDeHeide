@@ -1,0 +1,293 @@
+{
+  "unique_with_diacritics": 5252,
+  "unique_without_diacritics": 4923,
+  "vocabulary_reduction_pct": 6.3,
+  "ambiguous_forms": 300,
+  "affected_tokens": 9420,
+  "affected_pct": 39.3,
+  "grammatical_examples": [
+    {
+      "collapsed_form": "\u03ba\u03b1\u03b9",
+      "frequency": 1042,
+      "original_forms": [
+        "\u03ba\u03b1\u03af",
+        "\u03ba\u03b1\u1f76"
+      ],
+      "n_originals": 2
+    },
+    {
+      "collapsed_form": "\u03b5\u03bd",
+      "frequency": 691,
+      "original_forms": [
+        "\u1f10\u03bd",
+        "\u1f13\u03bd",
+        "\u1f14\u03bd",
+        "\u1f15\u03bd"
+      ],
+      "n_originals": 4
+    },
+    {
+      "collapsed_form": "\u03b4\u03b5",
+      "frequency": 528,
+      "original_forms": [
+        "\u03b4\u03ad",
+        "\u03b4\u1f72"
+      ],
+      "n_originals": 2
+    },
+    {
+      "collapsed_form": "\u03bf",
+      "frequency": 408,
+      "original_forms": [
+        "\u1f41",
+        "\u1f43",
+        "\u1f45"
+      ],
+      "n_originals": 3
+    },
+    {
+      "collapsed_form": "\u03b3\u03b1\u03c1",
+      "frequency": 401,
+      "original_forms": [
+        "\u03b3\u03ac\u03c1",
+        "\u03b3\u1f70\u03c1"
+      ],
+      "n_originals": 2
+    },
+    {
+      "collapsed_form": "\u03c4\u03bf",
+      "frequency": 376,
+      "original_forms": [
+        "\u03c4\u03cc",
+        "\u03c4\u1f78"
+      ],
+      "n_originals": 2
+    },
+    {
+      "collapsed_form": "\u03b7",
+      "frequency": 355,
+      "original_forms": [
+        "\u1f21",
+        "\u1f22",
+        "\u1f24",
+        "\u1f25",
+        "\u1f96",
+        "\u1f97"
+      ],
+      "n_originals": 6
+    },
+    {
+      "collapsed_form": "\u03b5\u03b9\u03c2",
+      "frequency": 327,
+      "original_forms": [
+        "\u03b5\u1f30\u03c2",
+        "\u03b5\u1f37\u03c2"
+      ],
+      "n_originals": 2
+    },
+    {
+      "collapsed_form": "\u03bc\u03b7",
+      "frequency": 272,
+      "original_forms": [
+        "\u03bc\u03ae",
+        "\u03bc\u1f74"
+      ],
+      "n_originals": 2
+    },
+    {
+      "collapsed_form": "\u03bf\u03c5",
+      "frequency": 236,
+      "original_forms": [
+        "\u03bf\u1f50",
+        "\u03bf\u1f52",
+        "\u03bf\u1f54",
+        "\u03bf\u1f57"
+      ],
+      "n_originals": 4
+    },
+    {
+      "collapsed_form": "\u03c4\u03b7\u03bd",
+      "frequency": 222,
+      "original_forms": [
+        "\u03c4\u03ae\u03bd",
+        "\u03c4\u1f74\u03bd"
+      ],
+      "n_originals": 2
+    },
+    {
+      "collapsed_form": "\u03b1\u03bb\u03bb\u03b1",
+      "frequency": 187,
+      "original_forms": [
+        "\u1f00\u03bb\u03bb\u03ac",
+        "\u1f00\u03bb\u03bb\u1f70",
+        "\u1f04\u03bb\u03bb\u03b1"
+      ],
+      "n_originals": 3
+    },
+    {
+      "collapsed_form": "\u03b5\u03b9",
+      "frequency": 184,
+      "original_forms": [
+        "\u03b5\u1f30",
+        "\u03b5\u1f34",
+        "\u03b5\u1f36"
+      ],
+      "n_originals": 3
+    },
+    {
+      "collapsed_form": "\u03c4\u03bf\u03bd",
+      "frequency": 179,
+      "original_forms": [
+        "\u03c4\u03cc\u03bd",
+        "\u03c4\u1f78\u03bd"
+      ],
+      "n_originals": 2
+    },
+    {
+      "collapsed_form": "\u03b5\u03c3\u03c4\u03b9\u03bd",
+      "frequency": 147,
+      "original_forms": [
+        "\u1f10\u03c3\u03c4\u03af\u03bd",
+        "\u1f10\u03c3\u03c4\u03b9\u03bd",
+        "\u1f10\u03c3\u03c4\u1f76\u03bd",
+        "\u1f14\u03c3\u03c4\u03b9\u03bd"
+      ],
+      "n_originals": 4
+    },
+    {
+      "collapsed_form": "\u03c9\u03c2",
+      "frequency": 119,
+      "original_forms": [
+        "\u1f61\u03c2",
+        "\u1f65\u03c2"
+      ],
+      "n_originals": 2
+    },
+    {
+      "collapsed_form": "\u03bc\u03bf\u03c5",
+      "frequency": 115,
+      "original_forms": [
+        "\u03bc\u03bf\u03c5",
+        "\u03bc\u03bf\u03cd"
+      ],
+      "n_originals": 2
+    },
+    {
+      "collapsed_form": "\u03b8\u03b5\u03bf\u03c2",
+      "frequency": 105,
+      "original_forms": [
+        "\u03b8\u03b5\u03cc\u03c2",
+        "\u03b8\u03b5\u1f78\u03c2"
+      ],
+      "n_originals": 2
+    },
+    {
+      "collapsed_form": "\u03c0\u03c1\u03bf\u03c2",
+      "frequency": 103,
+      "original_forms": [
+        "\u03c0\u03c1\u03cc\u03c2",
+        "\u03c0\u03c1\u1f78\u03c2"
+      ],
+      "n_originals": 2
+    },
+    {
+      "collapsed_form": "\u03bf\u03b9",
+      "frequency": 100,
+      "original_forms": [
+        "\u03bf\u1f31",
+        "\u03bf\u1f33"
+      ],
+      "n_originals": 2
+    },
+    {
+      "collapsed_form": "\u03c4\u03bf\u03c5\u03c4\u03bf",
+      "frequency": 90,
+      "original_forms": [
+        "\u03c4\u03bf\u1fe6\u03c4\u03bf",
+        "\u03c4\u03bf\u1fe6\u03c4\u03cc"
+      ],
+      "n_originals": 2
+    },
+    {
+      "collapsed_form": "\u03c4\u03b9\u03c2",
+      "frequency": 90,
+      "original_forms": [
+        "\u03c4\u03af\u03c2",
+        "\u03c4\u03b9\u03c2"
+      ],
+      "n_originals": 2
+    },
+    {
+      "collapsed_form": "\u03c4\u03b9",
+      "frequency": 84,
+      "original_forms": [
+        "\u03c4\u03af",
+        "\u03c4\u03b9"
+      ],
+      "n_originals": 2
+    },
+    {
+      "collapsed_form": "\u03b5\u03b1\u03bd",
+      "frequency": 83,
+      "original_forms": [
+        "\u1f10\u03ac\u03bd",
+        "\u1f10\u1f70\u03bd"
+      ],
+      "n_originals": 2
+    },
+    {
+      "collapsed_form": "\u03ba\u03b1\u03b8\u03c9\u03c2",
+      "frequency": 70,
+      "original_forms": [
+        "\u03ba\u03b1\u03b8\u03ce\u03c2",
+        "\u03ba\u03b1\u03b8\u1f7c\u03c2"
+      ],
+      "n_originals": 2
+    },
+    {
+      "collapsed_form": "\u03b1\u03b4\u03b5\u03bb\u03c6\u03bf\u03b9",
+      "frequency": 67,
+      "original_forms": [
+        "\u1f00\u03b4\u03b5\u03bb\u03c6\u03bf\u03af",
+        "\u1f00\u03b4\u03b5\u03bb\u03c6\u03bf\u1f76"
+      ],
+      "n_originals": 2
+    },
+    {
+      "collapsed_form": "\u03b5\u03b3\u03c9",
+      "frequency": 66,
+      "original_forms": [
+        "\u1f10\u03b3\u03ce",
+        "\u1f10\u03b3\u1f7c"
+      ],
+      "n_originals": 2
+    },
+    {
+      "collapsed_form": "\u03b1\u03c5\u03c4\u03c9\u03bd",
+      "frequency": 65,
+      "original_forms": [
+        "\u03b1\u1f50\u03c4\u1ff6\u03bd",
+        "\u03b1\u1f51\u03c4\u1ff6\u03bd"
+      ],
+      "n_originals": 2
+    },
+    {
+      "collapsed_form": "\u03b5\u03c0\u03b9",
+      "frequency": 63,
+      "original_forms": [
+        "\u1f10\u03c0\u03af",
+        "\u1f10\u03c0\u1f76"
+      ],
+      "n_originals": 2
+    },
+    {
+      "collapsed_form": "\u03bc\u03b5\u03bd",
+      "frequency": 55,
+      "original_forms": [
+        "\u03bc\u03ad\u03bd",
+        "\u03bc\u1f72\u03bd"
+      ],
+      "n_originals": 2
+    }
+  ]
+}

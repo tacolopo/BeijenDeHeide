@@ -1,0 +1,242 @@
+{
+  "Baseline (7 undisputed)": {
+    "n_pauline_chunks": 283,
+    "n_impostor_chunks": 378,
+    "n_titus_chunks": 7,
+    "vocab_size": 10655,
+    "per_run": [
+      {
+        "run": 1,
+        "titus_avg_prob": 56.9,
+        "titus_chunks_pauline": 4,
+        "titus_chunk_probs": [
+          0.0,
+          0.998,
+          0.995,
+          0.993,
+          0.0,
+          0.0,
+          0.997
+        ]
+      },
+      {
+        "run": 2,
+        "titus_avg_prob": 33.1,
+        "titus_chunks_pauline": 2,
+        "titus_chunk_probs": [
+          0.001,
+          0.001,
+          0.327,
+          0.994,
+          0.001,
+          0.001,
+          0.991
+        ]
+      },
+      {
+        "run": 3,
+        "titus_avg_prob": 42.5,
+        "titus_chunks_pauline": 3,
+        "titus_chunk_probs": [
+          0.0,
+          0.0,
+          0.986,
+          0.993,
+          0.0,
+          0.0,
+          0.998
+        ]
+      },
+      {
+        "run": 4,
+        "titus_avg_prob": 13.8,
+        "titus_chunks_pauline": 1,
+        "titus_chunk_probs": [
+          0.001,
+          0.001,
+          0.964,
+          0.002,
+          0.001,
+          0.001,
+          0.0
+        ]
+      },
+      {
+        "run": 5,
+        "titus_avg_prob": 30.8,
+        "titus_chunks_pauline": 2,
+        "titus_chunk_probs": [
+          0.0,
+          0.281,
+          0.879,
+          0.001,
+          0.0,
+          0.0,
+          0.995
+        ]
+      }
+    ],
+    "mean_titus_prob": "35.4",
+    "std_titus_prob": "14.2"
+  },
+  "With Pastorals (+1Tim, +2Tim)": {
+    "n_pauline_chunks": 318,
+    "n_impostor_chunks": 378,
+    "n_titus_chunks": 7,
+    "vocab_size": 11169,
+    "per_run": [
+      {
+        "run": 1,
+        "titus_avg_prob": 83.8,
+        "titus_chunks_pauline": 6,
+        "titus_chunk_probs": [
+          0.975,
+          0.996,
+          0.997,
+          0.999,
+          0.0,
+          0.896,
+          0.999
+        ]
+      },
+      {
+        "run": 2,
+        "titus_avg_prob": 56.5,
+        "titus_chunks_pauline": 4,
+        "titus_chunk_probs": [
+          0.007,
+          0.003,
+          0.958,
+          0.995,
+          0.997,
+          0.004,
+          0.992
+        ]
+      },
+      {
+        "run": 3,
+        "titus_avg_prob": 53.4,
+        "titus_chunks_pauline": 5,
+        "titus_chunk_probs": [
+          0.992,
+          0.017,
+          0.574,
+          0.507,
+          0.78,
+          0.01,
+          0.855
+        ]
+      },
+      {
+        "run": 4,
+        "titus_avg_prob": 88.6,
+        "titus_chunks_pauline": 7,
+        "titus_chunk_probs": [
+          0.98,
+          0.985,
+          0.524,
+          0.988,
+          0.998,
+          0.738,
+          0.989
+        ]
+      },
+      {
+        "run": 5,
+        "titus_avg_prob": 85.7,
+        "titus_chunks_pauline": 6,
+        "titus_chunk_probs": [
+          0.999,
+          0.999,
+          0.999,
+          0.999,
+          0.003,
+          0.998,
+          0.999
+        ]
+      }
+    ],
+    "mean_titus_prob": "73.6",
+    "std_titus_prob": "15.3"
+  },
+  "All disputed as Pauline": {
+    "n_pauline_chunks": 431,
+    "n_impostor_chunks": 378,
+    "n_titus_chunks": 7,
+    "vocab_size": 12348,
+    "per_run": [
+      {
+        "run": 1,
+        "titus_avg_prob": 69.8,
+        "titus_chunks_pauline": 5,
+        "titus_chunk_probs": [
+          1.0,
+          0.022,
+          1.0,
+          1.0,
+          0.861,
+          0.002,
+          1.0
+        ]
+      },
+      {
+        "run": 2,
+        "titus_avg_prob": 70.4,
+        "titus_chunks_pauline": 5,
+        "titus_chunk_probs": [
+          0.999,
+          0.127,
+          0.226,
+          0.997,
+          0.577,
+          1.0,
+          0.999
+        ]
+      },
+      {
+        "run": 3,
+        "titus_avg_prob": 31.5,
+        "titus_chunks_pauline": 1,
+        "titus_chunk_probs": [
+          0.917,
+          0.113,
+          0.396,
+          0.202,
+          0.238,
+          0.175,
+          0.166
+        ]
+      },
+      {
+        "run": 4,
+        "titus_avg_prob": 71.6,
+        "titus_chunks_pauline": 5,
+        "titus_chunk_probs": [
+          0.998,
+          0.004,
+          0.011,
+          1.0,
+          1.0,
+          1.0,
+          0.999
+        ]
+      },
+      {
+        "run": 5,
+        "titus_avg_prob": 71.3,
+        "titus_chunks_pauline": 5,
+        "titus_chunk_probs": [
+          1.0,
+          0.003,
+          0.988,
+          1.0,
+          1.0,
+          0.002,
+          0.999
+        ]
+      }
+    ],
+    "mean_titus_prob": "62.9",
+    "std_titus_prob": "15.7"
+  }
+}

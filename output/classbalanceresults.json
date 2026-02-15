@@ -1,0 +1,113 @@
+{
+  "metadata": {
+    "pauline_chunks": 283,
+    "impostor_chunks": 378,
+    "titus_chunks": 7,
+    "pauline_epistles": [
+      "Romans",
+      "1 Corinthians",
+      "2 Corinthians",
+      "Galatians",
+      "Philippians",
+      "1 Thessalonians",
+      "Philemon"
+    ],
+    "impostor_epistles": [
+      "James",
+      "1 Peter",
+      "2 Peter",
+      "1 John",
+      "2 John",
+      "3 John",
+      "Jude",
+      "1 Clement",
+      "Ignatius to Ephesians",
+      "Ignatius to Magnesians",
+      "Ignatius to Trallians",
+      "Ignatius to Romans",
+      "Ignatius to Philadelphians",
+      "Ignatius to Smyrnaeans",
+      "Ignatius to Polycarp",
+      "Barnabas"
+    ]
+  },
+  "test_a_balance_sweep": [
+    {
+      "target_pauline_frac": 0.3,
+      "actual_pauline_frac": 0.428,
+      "n_pauline": 283,
+      "n_impostor": 378,
+      "titus_prob": 21.0
+    },
+    {
+      "target_pauline_frac": 0.4,
+      "actual_pauline_frac": 0.428,
+      "n_pauline": 283,
+      "n_impostor": 378,
+      "titus_prob": 35.1
+    },
+    {
+      "target_pauline_frac": 0.5,
+      "actual_pauline_frac": 0.5,
+      "n_pauline": 283,
+      "n_impostor": 283,
+      "titus_prob": 14.1
+    },
+    {
+      "target_pauline_frac": 0.6,
+      "actual_pauline_frac": 0.601,
+      "n_pauline": 283,
+      "n_impostor": 188,
+      "titus_prob": 15.2
+    },
+    {
+      "target_pauline_frac": 0.7,
+      "actual_pauline_frac": 0.7,
+      "n_pauline": 283,
+      "n_impostor": 121,
+      "titus_prob": 15.3
+    },
+    {
+      "target_pauline_frac": 0.8,
+      "actual_pauline_frac": 0.802,
+      "n_pauline": 283,
+      "n_impostor": 70,
+      "titus_prob": 81.2
+    }
+  ],
+  "test_b_matched_balance": {
+    "n_pauline": 283,
+    "n_impostor_sampled": 153,
+    "actual_pauline_frac": 0.649,
+    "titus_prob": 29.2,
+    "comparison": {
+      "old_corpus_65pct_balance": 53.4,
+      "new_corpus_43pct_balance": 30.9,
+      "new_corpus_65pct_balance": 29.2
+    }
+  },
+  "test_c_random_labels": [
+    {
+      "label_frac": 0.43,
+      "trials": [
+        15.6,
+        56.3,
+        1.1
+      ],
+      "mean": 24.3,
+      "base_rate": 43.0,
+      "difference_pp": -18.7
+    },
+    {
+      "label_frac": 0.65,
+      "trials": [
+        41.2,
+        43.4,
+        52.9
+      ],
+      "mean": 45.8,
+      "base_rate": 65.0,
+      "difference_pp": -19.2
+    }
+  ]
+}
